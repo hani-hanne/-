@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สั่งซื้อหนังสือ - Mona Portfolio</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="top-controls">
+            <button id="themeToggle" class="theme-toggle-btn">
+                <i id="themeIcon" class="fa-solid fa-sun"></i>
+            </button>
+            <div class="lang-selector">
+                <button class="lang-btn">
+                    <i class="fa-solid fa-globe"></i>
+                    <span class="lang-th">TH</span>
+                    <span class="lang-ko" style="display:none;">KO</span>
+                    <span class="lang-en" style="display:none;">EN</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="lang-dropdown">
+                    <div class="lang-item lang-option" data-lang="th">ไทย (TH)</div>
+                    <div class="lang-item lang-option" data-lang="ko">한국어 (KO)</div>
+                    <div class="lang-item lang-option" data-lang="en">English (EN)</div>
+                </div>
+            </div>
+        </div>
+
+        <a href="index.html">
+            <span class="lang-th">หน้าแรก</span>
+            <span class="lang-ko" style="display:none;">홈</span>
+            <span class="lang-en" style="display:none;">HOME</span>
+        </a>
+        <a href="order.html" class="active" style="color: #5f9ea0;">
+            <span class="lang-th">สั่งซื้อ</span>
+            <span class="lang-ko" style="display:none;">주문하기</span>
+            <span class="lang-en" style="display:none;">ORDER</span>
+        </a>
+        <a href="track.html">
+            <span class="lang-th">สถานะ</span>
+            <span class="lang-ko" style="display:none;">조회</span>
+            <span class="lang-en" style="display:none;">TRACK</span>
+        </a>
+        <a href="contact.html">
+            <span class="lang-th">ติดต่อ</span>
+            <span class="lang-ko" style="display:none;">문의하기</span>
+            <span class="lang-en" style="display:none;">CONTACT</span>
+        </a>
+    </header>
+    
+    <main class="order-page">
+        <section class="order-container">
+            <h2 class="lang-th">สั่งซื้อหนังสือ</h2>
+            <h2 class="lang-ko" style="display:none;">도서 주문</h2>
+            <h2 class="lang-en" style="display:none;">Order Book</h2>
+
+            <form id="orderForm">
+                <!-- ข้อมูลลูกค้า -->
+                <div class="form-group">
+                    <label>
+                        <span class="lang-th">ชื่อ-นามสกุล</span>
+                        <span class="lang-ko" style="display:none;">이름 및 성함</span>
+                        <span class="lang-en" style="display:none;">Full Name</span>
+                    </label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>E-mail</label>
+                    <input type="email" name="mail" required>
+                </div>
+
+                <!-- ระบบจำนวนและราคา -->
+                <div class="form-group">
+                    <label>
+                        <span class="lang-th">จำนวนเล่ม (สูงสุด 3 เล่ม)</span>
+                        <span class="lang-ko" style="display:none;">수량 (최대 3권)</span>
+                        <span class="lang-en" style="display:none;">Quantity (Max 3 books)</span>
+                    </label>
+                    <div class="quantity-control">
+                        <button type="button" onclick="changeQty(-1)">-</button>
+                        <input type="number" id="qty" value="1" readonly>
+                        <button type="button" onclick="changeQty(1)">+</button>
+                    </div>
+                </div>
+
+                <!-- แยกที่อยู่ตามแบบมาตรฐานไทย -->
+                <div class="address-grid">
+                    <div class="form-group">
+                        <label>
+                            <span class="lang-th">จังหวัด</span>
+                            <span class="lang-ko" style="display:none;">주/지방</span>
+                            <span class="lang-en" style="display:none;">Province</span>
+                        </label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <span class="lang-th">อำเภอ/เขต</span>
+                            <span class="lang-ko" style="display:none;">군/구</span>
+                            <span class="lang-en" style="display:none;">District</span>
+                        </label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <span class="lang-th">รหัสไปรษณีย์</span>
+                            <span class="lang-ko" style="display:none;">우편번호</span>
+                            <span class="lang-en" style="display:none;">Postal Code</span>
+                        </label>
+                        <input type="text" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <span class="lang-th">บ้านเลขที่/ถนน/ตำบล</span>
+                        <span class="lang-ko" style="display:none;">상세주소 (주소/도로명/동)</span>
+                        <span class="lang-en" style="display:none;">Address (House No./Street/Sub-district)</span>
+                    </label>
+                    <textarea rows="2" required></textarea>
+                </div>
+
+                <div class="order-summary">
+                    <h3>
+                        <span class="lang-th">สรุปรายการสั่งซื้อ</span>
+                        <span class="lang-ko" style="display:none;">주문 요약</span>
+                        <span class="lang-en" style="display:none;">Order Summary</span>
+                    </h3>
+                    <div class="summary-item">
+                        <span class="lang-th">โลกของนาฬิกาและสีของฤดู</span>
+                        <span class="lang-ko" style="display:none;">시계의 세계와 계절의 색</span>
+                        <span class="lang-en" style="display:none;">The World of Time Book</span>
+                        <p>
+                            <span class="lang-th">รวม: <span class="total-price">790</span> บาท</span>
+                            <span class="lang-ko" style="display:none;">총 금액: <span class="total-price">790</span> 바트</span>
+                            <span class="lang-en" style="display:none;">Total: <span class="total-price">790</span> Baht</span>
+                        </p>
+                    </div>
+                    <div class="summary-item">
+                        <span class="lang-th">ค่าจัดส่ง </span>
+                        <span class="lang-ko" style="display:none;">배송비 </span>
+                        <span class="lang-en" style="display:none;">Shipping Fee </span>
+                        <span class="lang-th">ฟรี</span>
+                        <span class="lang-ko" style="display:none;">무료 배송</span>
+                        <span class="lang-en" style="display:none;">Free</span>
+                    </div>
+                    <button type="button" class="buy-btn" onclick="goToPayment()">
+                        <span class="lang-th">ยืนยันการสั่งซื้อ</span>
+                        <span class="lang-ko" style="display:none;">주문 확인</span>
+                        <span class="lang-en" style="display:none;">Confirm Order</span>
+                    </button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

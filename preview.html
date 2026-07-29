@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ทดลองอ่าน - โลกของนาฬิกา และสีของฤดู</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="top-controls">
+                <button id="themeToggle" class="theme-toggle-btn">
+                    <i id="themeIcon" class="fa-solid fa-sun"></i>
+                </button>
+
+            <div class="lang-selector">
+                <button class="lang-btn">
+                    <i class="fa-solid fa-globe"></i>
+                    <span class="lang-th">TH</span>
+                    <span class="lang-ko" style="display:none;">KO</span>
+                    <span class="lang-en" style="display:none;">EN</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="lang-dropdown">
+                    <div class="lang-item lang-option" data-lang="th">ไทย (TH)</div>
+                    <div class="lang-item lang-option" data-lang="ko">한국어 (KO)</div>
+                    <div class="lang-item lang-option" data-lang="en">English (EN)</div>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-links">
+                <a href="index.html">
+                    <span class="lang-th">หน้าแรก</span>
+                    <span class="lang-ko" style="display:none;">홈</span>
+                    <span class="lang-en" style="display:none;">HOME</span>
+                </a>
+                <a href="order.html">
+                    <span class="lang-th">สั่งซื้อ</span>
+                    <span class="lang-ko" style="display:none;">주문하기</span>
+                    <span class="lang-en" style="display:none;">ORDER</span>
+                </a>
+                <a href="track.html">
+                    <span class="lang-th">สถานะ</span>
+                    <span class="lang-ko" style="display:none;">조회</span>
+                    <span class="lang-en" style="display:none;">TRACK</span>
+                </a>
+                <a href="contact.html" class="active" style="color: #5f9ea0;">
+                    <span class="lang-th">ติดต่อ</span>
+                    <span class="lang-ko" style="display:none;">문의하기</span>
+                    <span class="lang-en" style="display:none;">CONTACT</span>
+                </a>
+            </nav>
+    </header>
+
+    <main class="preview-page">
+        <div class="preview-container">
+            <!-- หัวข้อหนังสือ -->
+            <div class="preview-header">
+                <span class="badge">Sample Preview</span>
+                <h1>시계의 세계와 계절의 색</h1>
+                <h3>โลกของนาฬิกา และสีของฤดู</h3>
+                <p class="author">โดย Jung Mona</p>
+            </div>
+
+            <!-- ส่วนรูปภาพสำหรับสไลด์ (ใช้คลาส book-page-wrapper ตาม JavaScript) -->
+            <div class="book-page-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <div id="image-viewer">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-01.jpg" class="page-img preview-img active">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-02.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-03.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-164.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-04.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-163.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-162.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-05.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-06.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-161.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-160.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-07.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-08.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-159.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-158.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-09.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-10.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-157.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-156.jpg" class="page-img preview-img">
+                    <img src="Book img/시계의 세계와 계절의 색_1 (1)-11.jpg" class="page-img preview-img">
+                </div>
+
+                <!-- ปุ่มควบคุมสไลด์ -->
+                <div class="nav-buttons">
+                    <button class="prev-btn">ก่อนหน้า</button>
+                    <span class="page-indicator">1 / 20</span>
+                    <button class="next-btn">ถัดไป</button>
+                </div>
+            </div>
+
+            <article class="preview-content">
+                <h3>บทนำ: เข็มสั้นที่หมุนช้า และใบไม้ที่ร่วงหล่น</h3>
+                <p>
+                    เคยตั้งคำถามกับตัวเองไหมว่า... ทำไมเวลาที่เรามีความสุข เข็มนาฬิกาถึงได้เดินเร็วนัก 
+                    แต่ในยามที่เราต้องเผชิญกับความเจ็บปวดหรือความเหงา เข็มเล่มเดียวกันกลับเดินช้าเสียจนเหมือนมันจะหยุดหมุน
+                </p>
+                <p>
+                    ชีวิตของเราทุกคนก็คงไม่ต่างจากนาฬิกาเรือนเก่า ที่ยังคงทำหน้าที่หมุนวนไปตามกลไกอย่างซื่อสัตย์ 
+                    ผ่านพ้นจากฤดูร้อนอันอบอุ่น เข้าสู่ฤดูใบไม้ร่วงที่เงียบเหงา และบางครั้งเราก็ต้องติดอยู่ในฤดูหนาวอันยาวนาน... 
+                    แต่สิ่งหนึ่งที่นาฬิกาบอกเราเสมอคือ "ไม่มีฤดูใดที่จะคงอยู่ตลอดไป" และวันหนึ่งฤดูใบไม้ผลิจะเวียนกลับมาอีกครั้ง
+                </p>
+                <p class="preview-dots">. . . . . . . . . . . . . . . . .</p>
+                <p class="preview-footer-text">นี่ยังเป็นเพียงส่วนหนึ่งของความอบอุ่นในเล่มเท่านั้น...</p>
+            </article>
+
+            <!-- ปุ่มนำทางด้านล่าง -->
+            <div class="preview-actions">
+                <a href="index.html#order" class="back-btn">กลับหน้าหลัก</a>
+                <a href="order.html" class="buy-btn">สั่งซื้อหนังสือเล่มเต็ม</a>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

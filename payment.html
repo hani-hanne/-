@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ชำระเงิน - Mona Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .payment-page { padding: 100px 20px; text-align: center; background: #fff8dc; min-height: 100vh; }
+        .qr-box { background: white; padding: 40px; border-radius: 20px; display: inline-block; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .qr-img { width: 250px; height: 250px; object-fit: contain; margin: 20px 0; background: #eee; }
+    </style>
+</head>
+<body>
+    <main class="payment-page">
+        <div class="qr-box">
+            <h2>สแกนเพื่อชำระเงิน</h2>
+            <p>ยอดที่ต้องชำระ: <span id="final-amount">790</span> บาท</p>
+            
+            <!-- รูป QR Code -->
+            <img id="qr-img" src="img/qr-790.jpg" alt="QR Code" class="qr-img">
+            
+            <p style="color: red;">*กรุณาแนบสลิปการโอนเงิน แล้วกดปุ่มยืนยันด้านล่าง*</p>
+            
+            <div class="form-group" style="margin-bottom: 20px;">
+                <label style="display: block; margin-bottom: 8px;">แนบสลิปการโอนเงิน</label>
+                <input type="file" id="slip-file" accept="image/*" required>
+            </div>
+            
+            <button type="button" class="buy-btn" onclick="finishOrder()">สั่งซื้อสำเร็จ</button>
+        </div>
+    </main>
+
+    <!-- เรียกใช้งานไฟล์ sparkles.js -->
+    <script src="js/sparkles.js"></script>
+
+    <!-- โค้ด JavaScript จัดการยอดเงินและเปลี่ยนรูป QR Code -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            // 1. ดึงค่าราคารวมจากหน้า order (ถ้าไม่มีให้ใช้ 790 เป็นค่าเริ่มต้น)
+            const orderTotal = sessionStorage.getItem('orderTotal') || '790';
+            
+            // 2. แสดงยอดเงินบนหน้าจอ
+            const finalAmountEl = document.getElementById('final-amount');
+            if (finalAmountEl) {
+                finalAmountEl.innerText = orderTotal;
+            }
+            
+            // 3. กำหนดเงื่อนไขเปลี่ยนรูป QR Code ตามราคา
+            const qrImgEl = document.getElementById('qr-img');
+            if (qrImgEl) {
+                let qrFile = 'img/my-qr-code.jpg'; // รูปสำรอง (ค่าเริ่มต้น หรือกรณีราคาอื่นๆ)
+                
+                if (orderTotal === '790') {
+                    qrFile = 'img/qr-790.jpg';     // รูปสำหรับ 1 เล่ม
+                } else if (orderTotal === '1580') {
+                    qrFile = 'img/qr-1580.jpg';   // รูปสำหรับ 2 เล่ม
+                } else if (orderTotal === '2370') {
+                    qrFile = 'img/qr-2370.jpg';   // รูปสำหรับ 3 เล่ม
+                }
+                
+                qrImgEl.src = qrFile;
+            }
+        });
+
+        // ฟังก์ชันเมื่อกดปุ่มยืนยันสั่งซื้อ
+        function finishOrder() {
+            const slipInput = document.getElementById('slip-file');
+            
+            if (slipInput && slipInput.files.length === 0) {
+                alert('กรุณาแนบสลิปการโอนเงินก่อนกดยืนยันค่ะ');
+                return;
+            }
+            
+            alert('สั่งซื้อสำเร็จ! ขอบคุณที่อุดหนุนนะคะ');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

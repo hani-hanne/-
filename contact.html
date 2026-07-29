@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="lang-th">โลกของนาฬิกาและสีของฤดู - ติดต่อ</title>
+    <title class="lang-ko">시계의 세계와 계절의 색 - 문의하기</title>
+    <title class="lang-en">The World of Time and Colors of the Seasons - Contact</title>
+    
+    <!-- ลิงก์ไฟล์ CSS หลัก และ FontAwesome -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="web-container">
+        <!-- Navbar ด้านบนสุด -->
+        <header class="navbar">
+            <nav class="nav-links">
+                <a href="index.html">
+                    <span class="lang-th">หน้าแรก</span>
+                    <span class="lang-ko" style="display:none;">홈</span>
+                    <span class="lang-en" style="display:none;">HOME</span>
+                </a>
+                <a href="order.html">
+                    <span class="lang-th">สั่งซื้อ</span>
+                    <span class="lang-ko" style="display:none;">주문하기</span>
+                    <span class="lang-en" style="display:none;">ORDER</span>
+                </a>
+                <a href="track.html">
+                    <span class="lang-th">สถานะ</span>
+                    <span class="lang-ko" style="display:none;">조회</span>
+                    <span class="lang-en" style="display:none;">TRACK</span>
+                </a>
+                <a href="contact.html" class="active" style="color: #5f9ea0;">
+                    <span class="lang-th">ติดต่อ</span>
+                    <span class="lang-ko" style="display:none;">문의하기</span>
+                    <span class="lang-en" style="display:none;">CONTACT</span>
+                </a>
+            </nav>
+
+            <div class="top-controls">
+                <button id="themeToggle" class="theme-toggle-btn">
+                    <i id="themeIcon" class="fa-solid fa-sun"></i>
+                </button>
+                <div class="lang-selector">
+                    <button class="lang-btn">
+                        <i class="fa-solid fa-globe"></i>
+                        <span class="lang-th">TH</span>
+                        <span class="lang-ko" style="display:none;">KO</span>
+                        <span class="lang-en" style="display:none;">EN</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <div class="lang-item lang-option" data-lang="th"><span class="flag">🇹🇭</span> THAI</div>
+                        <div class="lang-item lang-option" data-lang="ko"><span class="flag">🇰🇷</span> KOREAN</div>
+                        <div class="lang-item lang-option" data-lang="en"><span class="flag">🇬🇧</span> ENGLISH</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- เนื้อหาหลัก (Main Content) -->
+        <main class="main-card">
+            <div class="contact-container">
+                <h2 class="section-title">
+                    <span class="lang-th">ติดต่อเรา</span>
+                    <span class="lang-ko" style="display:none;">문의하기</span>
+                    <span class="lang-en" style="display:none;">CONTACT US</span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="lang-th">หากมีข้อสงสัยเกี่ยวกับหนังสือหรือสนใจร่วมงาน สามารถติดต่อพวกเราได้ผ่านช่องทางด้านล่างนี้</span>
+                    <span class="lang-ko" style="display:none;">책에 대한 문의나 협업 제안은 아래 채널을 통해 연락주세요.</span>
+                    <span class="lang-en" style="display:none;">If you have questions about the book or are interested in collaboration, please contact us below.</span>
+                </p>
+
+                <div class="contact-grid-layout">
+                    <div class="contact-methods">
+                        <a href="https://www.instagram.com/jung__mn___/" target="_blank" class="contact-item-link">
+                            <i class="fa-brands fa-instagram ig-icon"></i>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p>jung__mn___</p>
+                            </div>
+                        </a>
+                        <a href="https://www.tiktok.com/@monajung23" target="_blank" class="contact-item-link">
+                            <i class="fa-brands fa-tiktok"></i>
+                            <div>
+                                <h4>TikTok</h4>
+                                <p>(โ)มน(า)(monajung23)</p>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/@mymonajung" target="_blank" class="contact-item-link">
+                            <i class="fa-brands fa-youtube"></i>
+                            <div>
+                                <h4>YouTube</h4>
+                                <p>MonaJung</p>
+                            </div>
+                        </a>
+                        <a href="mailto:thewoeldoftime@gmail.com" class="contact-item-link">
+                            <i class="fa-solid fa-envelope mail-icon"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>thewoeldoftime@gmail.com</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <form class="contact-quick-form">
+                        <h3>
+                            <span class="lang-th">ส่งข้อความหาเรา</span>
+                            <span class="lang-ko" style="display:none;">메시지 보내기</span>
+                            <span class="lang-en" style="display:none;">Send us a Message</span>
+                        </h3>
+                        <input type="email" placeholder="อีเมลของคุณ" id="contactEmail" required>
+                        <textarea rows="4" placeholder="พิมพ์ข้อความที่นี่..." id="contactMessage" required></textarea>
+                        <button type="submit" class="btn btn-action">
+                            <span class="lang-th">ส่งข้อความ</span>
+                            <span class="lang-ko" style="display:none;">메시지 전송</span>
+                            <span class="lang-en" style="display:none;">SEND MESSAGE</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- ไฟล์ Script ภายนอก -->
+    <script src="js/sparkles.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

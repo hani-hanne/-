@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title class="lang-th">โลกของนาฬิกาและสีของฤดู</title>
+    <title class="lang-ko">시계의 세계와 계절의 색</title>
+    <title class="lang-en">The World of Time and Colors of the Seasons</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- วิดีโอพื้นหลัง -->
+    <video autoplay muted loop playsinline class="video-bg">
+        <source src="img/Hailuo_Video_Animate this cute pastel illus_531753992695984133.mp4" type="video/mp4">
+    </video>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="top-controls">
+            <button id="themeToggle" class="theme-toggle-btn">
+                <i id="themeIcon" class="fa-solid fa-sun"></i>
+            </button>
+
+            <div class="lang-selector">
+                <button class="lang-btn">
+                    <i class="fa-solid fa-globe"></i>
+                    <span class="lang-th">TH</span>
+                    <span class="lang-ko" style="display:none;">KO</span>
+                    <span class="lang-en" style="display:none;">EN</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="lang-dropdown">
+                    <div class="lang-item lang-option" data-lang="th">ไทย (TH)</div>
+                    <div class="lang-item lang-option" data-lang="ko">한국어 (KO)</div>
+                    <div class="lang-item lang-option" data-lang="en">English (EN)</div>
+                </div>
+            </div>
+        </div>
+
+        <a href="index.html" class="active" style="color: #5f9ea0;">
+            <span class="lang-th">หน้าแรก</span>
+            <span class="lang-ko" style="display:none;">홈</span>
+            <span class="lang-en" style="display:none;">HOME</span>
+        </a>
+        <a href="order.html">
+            <span class="lang-th">สั่งซื้อ</span>
+            <span class="lang-ko" style="display:none;">주문하기</span>
+            <span class="lang-en" style="display:none;">ORDER</span>
+        </a>
+        <a href="track.html">
+            <span class="lang-th">สถานะ</span>
+            <span class="lang-ko" style="display:none;">조회</span>
+            <span class="lang-en" style="display:none;">TRACK</span>
+        </a>
+        <a href="contact.html" >
+            <span class="lang-th">ติดต่อ</span>
+            <span class="lang-ko" style="display:none;">문의하기</span>
+            <span class="lang-en" style="display:none;">CONTACT</span>
+        </a>
+    </header>
+
+    <main>
+        <!-- Section: Home / Hero -->
+        <section id="home" class="hero-section">
+            <div class="content-wrapper">
+                <h1 id="greeting">สวัสดี</h1>
+                <h2>My name is MONA✿◕ ‿ ◕✿</h2>
+                
+                <article class="bio-box">
+                    <h2>(@jung__mn___)</h2>
+                    
+                    <p class="lang-th"><strong>Jung Mona</strong> เป็นครีเอทอร์สายไลฟ์สไตล์และนักศึกษาชาวไทยในกรุงเทพฯ ชื่นชอบการเรียนภาษา การรีวิวหนังสือ และการแบ่งปันแรงบันดาลใจในการใช้ชีวิต</p>
+                    <p class="lang-ko" style="display:none;"><strong>정모나</strong>는 방콕에 거주하는 태국의 인기 크리에이터이자 대학생입니다. 언어 학습, 책 리뷰, 라이프스타일 콘텐츠를 주로 공유합니다.</p>
+                    <p class="lang-en" style="display:none;"><strong>Jung Mona</strong> is a popular Thai digital creator and university student based in Bangkok, focusing on language learning, book reviews, and lifestyle content.</p>
+                </article>
+
+                <div class="social-buttons">
+                    <a href="https://www.tiktok.com/@monajung23" target="_blank" class="btn"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/jung__mn___/" target="_blank" class="btn"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Product / Books -->
+        <section id="order" class="product-section">
+            <h2 class="lang-th">ผลงานหนังสือของฉัน</h2>
+            <h2 class="lang-ko" style="display:none;">내 책 소개</h2>
+            <h2 class="lang-en" style="display:none;">My Books</h2>
+
+            <div class="promo-box">
+                <img src="img/ที่คั้นหนังสือ.pdf" width="50%">
+                <i class="fa-solid fa-gift"></i> 
+                <span>
+                    <span class="lang-th">แถมฟรี! ที่คั่นหนังสือ Limited Edition เฉพาะช่วงนี้เท่านั้น</span>
+                    <span class="lang-ko" style="display:none;">무료 증정! 한정판 책갈피 (기간 한정)</span>
+                    <span class="lang-en" style="display:none;">Free! Limited Edition Bookmark (For a limited time only)</span>
+                </span>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="book-cover"></div>
+                        
+                    <div class="book-details">
+                        <img src="img/mainbook.jpg" alt="Book Cover" class="minibook">
+                        <h3>시계의 세계와 계절의 색</h3>
+                        <h3>โลกของนาฬิกา และสีของฤดู</h3>
+                        <h5>
+                            <span class="lang-th">"เมื่อเวลาสอนให้เราเข้าใจความหมายของการเติบโตและการจากลา"</span>
+                            <span class="lang-ko" style="display:none;">"시간이 우리에게 성장과 이별의 의미를 가르쳐 줄 때"</span>
+                            <span class="lang-en" style="display:none;">"When time teaches us the meaning of growth and farewells"</span>
+                        </h5>
+                        
+                        <p class="lang-th">หนังสือที่ถ่ายทอดปรัชญาชีวิตผ่านการเปรียบเปรยเวลาเป็น "เข็มนาฬิกา" และชีวิตเป็น "สี่ฤดูกาล" ผู้เขียนร้อยเรียงความเจ็บปวดจากการสูญเสียบุคคลอันเป็นที่รักและความโดดเดี่ยว ออกมาเป็นบทกวีและเรื่องสั้นที่อ่านแล้วรู้สึกถึงไออุ่นท่ามกลางความหนาวเหน็บ</p>
+                        <p class="lang-ko" style="display:none;">시간을 '시계 바늘'로, 인생을 '사계절'로 비유하여 삶의 철학을 담아낸 책입니다. 소중한 사람을 잃은 아픔과 고독을 시와 단편소설로 엮어 추운 날씨 속에서도 따뜻함을 느낄 수 있습니다.</p>
+                        <p class="lang-en" style="display:none;">A book reflecting life's philosophy by comparing time to "clock hands" and life to the "four seasons." It weaves the pain of loss and loneliness into poetry and short stories, offering warmth in the cold.</p>
+                        
+                        <p><strong>
+                            <span class="lang-th">ราคา: 790 บาท</span>
+                            <span class="lang-ko" style="display:none;">가격: 790 바트</span>
+                            <span class="lang-en" style="display:none;">Price: 790 Baht</span>
+                        </strong></p>
+                        
+                        <div class="button-group">
+                            <a href="order.html" class="buy-btn">
+                                <span class="lang-th">สั่งซื้อ</span>
+                                <span class="lang-ko" style="display:none;">구매하기</span>
+                                <span class="lang-en" style="display:none;">Buy</span>
+                            </a>
+                            <a href="preview.html" class="read-btn">
+                                <span class="lang-th">อ่านต่อ</span>
+                                <span class="lang-ko" style="display:none;">미리보기</span>
+                                <span class="lang-en" style="display:none;">Preview</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Mona's Portfolio. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#home">
+                <span class="lang-th">Back to Top</span>
+                <span class="lang-ko" style="display:none;">맨 위로</span>
+                <span class="lang-en" style="display:none;">Back to Top</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
